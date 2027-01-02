@@ -19,10 +19,10 @@
       "total_nodes_yielded": 0
     },
     "0100uk": {
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "discovered_from": "VPsave",
       "first_seen_at": "2026-12-01T13:23:59.272520+00:00",
-      "last_probed_at": "2026-12-26T03:56:23.775960+00:00",
+      "last_probed_at": "2027-01-02T04:14:19.314193+00:00",
       "last_seen_at": "2026-12-01T13:23:59.272520+00:00",
       "status": "frozen",
       "total_nodes_yielded": 0
@@ -46,10 +46,10 @@
       "total_nodes_yielded": 0
     },
     "04067dg": {
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "discovered_from": "VPsave",
       "first_seen_at": "2026-12-01T13:23:59.275670+00:00",
-      "last_probed_at": "2026-12-26T03:56:24.005573+00:00",
+      "last_probed_at": "2027-01-02T04:14:19.315439+00:00",
       "last_seen_at": "2026-12-01T13:23:59.275670+00:00",
       "status": "frozen",
       "total_nodes_yielded": 0
@@ -64,10 +64,10 @@
       "total_nodes_yielded": 0
     },
     "054c07t": {
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "discovered_from": "VPsave",
       "first_seen_at": "2026-12-01T13:23:59.275709+00:00",
-      "last_probed_at": "2026-12-26T03:56:23.755784+00:00",
+      "last_probed_at": "2027-01-02T04:14:19.328771+00:00",
       "last_seen_at": "2026-12-01T13:23:59.275709+00:00",
       "status": "frozen",
       "total_nodes_yielded": 0
@@ -91,10 +91,10 @@
       "total_nodes_yielded": 0
     },
     "0bf6f481624ab443": {
-      "consecutive_failures": 11,
+      "consecutive_failures": 12,
       "discovered_from": "MTMVPN",
       "first_seen_at": "2026-10-25T02:34:12.405575+00:00",
-      "last_probed_at": "2026-12-26T03:56:23.996121+00:00",
+      "last_probed_at": "2027-01-02T04:14:19.323073+00:00",
       "last_seen_at": "2026-10-25T02:34:12.405575+00:00",
       "status": "frozen",
       "total_nodes_yielded": 0
@@ -127,12 +127,12 @@
       "total_nodes_yielded": 0
     },
     "11a3aet": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "discovered_from": "VmessProtocol",
       "first_seen_at": "2026-12-30T04:19:58.124312+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.924468+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.891779+00:00",
       "last_seen_at": "2026-12-30T04:19:58.124312+00:00",
-      "status": "candidate",
+      "status": "frozen",
       "total_nodes_yielded": 0
     },
     "120f2c88": {
@@ -145,18 +145,19 @@
       "total_nodes_yielded": 0
     },
     "12e4d2e3": {
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "discovered_from": "VPsave",
       "first_seen_at": "2026-12-01T13:23:59.275903+00:00",
-      "last_probed_at": "2026-12-26T03:56:23.986803+00:00",
+      "last_probed_at": "2027-01-02T04:14:19.058213+00:00",
       "last_seen_at": "2026-12-01T13:23:59.275903+00:00",
       "status": "frozen",
       "total_nodes_yielded": 0
     },
     "1565446e5c": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "V2cnf",
       "first_seen_at": "2027-01-01T04:46:46.299006+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.972314+00:00",
       "last_seen_at": "2027-01-01T04:46:46.299006+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -594,10 +595,10 @@
       "total_nodes_yielded": 0
     },
     "4azw0leguu5s": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "discovered_from": "VPsave",
       "first_seen_at": "2026-12-31T04:30:59.175592+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.965570+00:00",
+      "last_probed_at": "2027-01-02T04:14:19.051533+00:00",
       "last_seen_at": "2026-12-31T04:30:59.175592+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -1008,12 +1009,12 @@
       "total_nodes_yielded": 0
     },
     "85d7c15fb5b2": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "discovered_from": "proxy_mtm",
       "first_seen_at": "2026-12-30T04:19:57.278522+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.896191+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.979442+00:00",
       "last_seen_at": "2026-12-30T04:19:57.278522+00:00",
-      "status": "candidate",
+      "status": "frozen",
       "total_nodes_yielded": 0
     },
     "85d9e9g": {
@@ -1188,10 +1189,10 @@
       "total_nodes_yielded": 0
     },
     "ARv2ray": {
-      "consecutive_failures": 81,
+      "consecutive_failures": 82,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890413+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.458399+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.393063+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416402+00:00",
       "last_success_at": "2026-10-13T04:49:06.970242+00:00",
       "status": "active",
@@ -1201,11 +1202,11 @@
       "consecutive_failures": 0,
       "discovered_from": "hope_net",
       "first_seen_at": "2026-09-07T02:09:46.874875+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.722651+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.672739+00:00",
       "last_seen_at": "2026-09-07T02:09:46.874875+00:00",
-      "last_success_at": "2027-01-01T04:46:46.722657+00:00",
+      "last_success_at": "2027-01-02T04:14:17.672748+00:00",
       "status": "active",
-      "total_nodes_yielded": 6647
+      "total_nodes_yielded": 6704
     },
     "AccAbad": {
       "consecutive_failures": 8,
@@ -1307,9 +1308,10 @@
       "total_nodes_yielded": 0
     },
     "Alfiapp": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "Alfred_Config",
       "first_seen_at": "2027-01-01T04:46:46.863817+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.603936+00:00",
       "last_seen_at": "2027-01-01T04:46:46.863817+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -1327,11 +1329,11 @@
       "consecutive_failures": 0,
       "discovered_from": "hope_net",
       "first_seen_at": "2026-09-07T02:09:46.883644+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.863783+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.850204+00:00",
       "last_seen_at": "2026-09-07T02:09:46.883644+00:00",
-      "last_success_at": "2027-01-01T04:46:46.863800+00:00",
+      "last_success_at": "2027-01-02T04:14:17.850208+00:00",
       "status": "active",
-      "total_nodes_yielded": 2284
+      "total_nodes_yielded": 2288
     },
     "AlfredaFard": {
       "consecutive_failures": 7,
@@ -1382,11 +1384,11 @@
       "consecutive_failures": 0,
       "discovered_from": "ShadowsocksM",
       "first_seen_at": "2026-09-07T02:09:46.410549+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.844857+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.505738+00:00",
       "last_seen_at": "2026-09-07T02:09:46.410549+00:00",
-      "last_success_at": "2027-01-01T04:46:45.844861+00:00",
+      "last_success_at": "2027-01-02T04:14:17.505746+00:00",
       "status": "active",
-      "total_nodes_yielded": 5085
+      "total_nodes_yielded": 5125
     },
     "Apology": {
       "consecutive_failures": 5,
@@ -1679,23 +1681,23 @@
       "total_nodes_yielded": 0
     },
     "Bypaas_Chat": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "discovered_from": "Bypaas",
       "first_seen_at": "2026-12-30T04:19:58.814770+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.494470+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.601224+00:00",
       "last_seen_at": "2026-12-30T04:19:58.814770+00:00",
-      "status": "candidate",
+      "status": "frozen",
       "total_nodes_yielded": 0
     },
     "CUSTOMVPNSERVER": {
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890434+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.920324+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.505667+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416429+00:00",
-      "last_success_at": "2027-01-01T04:46:45.920335+00:00",
+      "last_success_at": "2027-01-02T04:14:17.505670+00:00",
       "status": "active",
-      "total_nodes_yielded": 5546
+      "total_nodes_yielded": 5593
     },
     "C_ramsar": {
       "consecutive_failures": 6,
@@ -1710,11 +1712,11 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890427+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.920423+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.360591+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416421+00:00",
-      "last_success_at": "2027-01-01T04:46:45.920428+00:00",
+      "last_success_at": "2027-01-02T04:14:17.360594+00:00",
       "status": "active",
-      "total_nodes_yielded": 5074
+      "total_nodes_yielded": 5117
     },
     "CluvexStudio": {
       "consecutive_failures": 6,
@@ -1736,10 +1738,10 @@
       "total_nodes_yielded": 36
     },
     "CryptoM": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "discovered_from": "alkai",
       "first_seen_at": "2026-12-31T04:31:01.205133+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.759450+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.629948+00:00",
       "last_seen_at": "2026-12-31T04:31:01.205133+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -1781,10 +1783,10 @@
       "total_nodes_yielded": 0
     },
     "DarkTeam_VPN": {
-      "consecutive_failures": 118,
+      "consecutive_failures": 119,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890423+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.363200+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.413901+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416416+00:00",
       "status": "active",
       "total_nodes_yielded": 0
@@ -1892,11 +1894,11 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890436+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.863940+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.009061+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416431+00:00",
-      "last_success_at": "2027-01-01T04:46:46.863953+00:00",
+      "last_success_at": "2027-01-02T04:14:18.009072+00:00",
       "status": "active",
-      "total_nodes_yielded": 1603
+      "total_nodes_yielded": 1616
     },
     "Dkaq1": {
       "consecutive_failures": 3,
@@ -1911,21 +1913,21 @@
       "consecutive_failures": 0,
       "discovered_from": "hope_net",
       "first_seen_at": "2026-09-18T02:30:59.139234+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.929520+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.075990+00:00",
       "last_seen_at": "2026-09-18T02:30:59.139234+00:00",
-      "last_success_at": "2027-01-01T04:46:46.929526+00:00",
+      "last_success_at": "2027-01-02T04:14:18.076003+00:00",
       "status": "active",
-      "total_nodes_yielded": 1502
+      "total_nodes_yielded": 1507
     },
     "Easy_Free_VPN": {
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890450+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.338791+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.273743+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416445+00:00",
-      "last_success_at": "2027-01-01T04:46:47.338805+00:00",
+      "last_success_at": "2027-01-02T04:14:18.273746+00:00",
       "status": "active",
-      "total_nodes_yielded": 590
+      "total_nodes_yielded": 595
     },
     "Electro_gg": {
       "consecutive_failures": 3,
@@ -1936,15 +1938,23 @@
       "status": "frozen",
       "total_nodes_yielded": 0
     },
+    "EliV2": {
+      "consecutive_failures": 0,
+      "discovered_from": "EliV2ray",
+      "first_seen_at": "2027-01-02T04:14:17.990108+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.990108+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "EliV2ray": {
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890431+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.864085+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.990072+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416426+00:00",
-      "last_success_at": "2027-01-01T04:46:46.864091+00:00",
+      "last_success_at": "2027-01-02T04:14:17.990092+00:00",
       "status": "active",
-      "total_nodes_yielded": 1666
+      "total_nodes_yielded": 1671
     },
     "Empathetic": {
       "consecutive_failures": 3,
@@ -2004,11 +2014,11 @@
       "consecutive_failures": 0,
       "discovered_from": "V2RayRootFree",
       "first_seen_at": "2026-09-07T02:09:46.883837+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.132580+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.360435+00:00",
       "last_seen_at": "2026-09-07T02:09:46.883837+00:00",
-      "last_success_at": "2027-01-01T04:46:46.132597+00:00",
+      "last_success_at": "2027-01-02T04:14:17.360452+00:00",
       "status": "active",
-      "total_nodes_yielded": 42191
+      "total_nodes_yielded": 42529
     },
     "FarsBetIr": {
       "consecutive_failures": 3,
@@ -2032,11 +2042,11 @@
       "consecutive_failures": 0,
       "discovered_from": "V2cnf",
       "first_seen_at": "2026-11-23T04:59:17.514124+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.338963+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.358722+00:00",
       "last_seen_at": "2026-11-23T04:59:17.514124+00:00",
-      "last_success_at": "2027-01-01T04:46:47.338968+00:00",
+      "last_success_at": "2027-01-02T04:14:18.358725+00:00",
       "status": "active",
-      "total_nodes_yielded": 981
+      "total_nodes_yielded": 994
     },
     "Fendi": {
       "consecutive_failures": 3,
@@ -2102,10 +2112,10 @@
       "total_nodes_yielded": 0
     },
     "Fragment_Monitor": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "discovered_from": "alkai",
       "first_seen_at": "2026-12-31T04:31:01.205163+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.936443+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.574118+00:00",
       "last_seen_at": "2026-12-31T04:31:01.205163+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -2123,27 +2133,27 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890439+00:00",
-      "last_probed_at": "2027-01-01T04:46:44.995198+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.077487+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416434+00:00",
-      "last_success_at": "2027-01-01T04:46:44.995220+00:00",
+      "last_success_at": "2027-01-02T04:14:17.077489+00:00",
       "status": "active",
-      "total_nodes_yielded": 4570
+      "total_nodes_yielded": 4581
     },
     "FreeV2rays": {
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890459+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.060137+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.868169+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416455+00:00",
-      "last_success_at": "2027-01-01T04:46:47.060156+00:00",
+      "last_success_at": "2027-01-02T04:14:17.868177+00:00",
       "status": "active",
-      "total_nodes_yielded": 2360
+      "total_nodes_yielded": 2380
     },
     "FreeVlessVpn": {
-      "consecutive_failures": 87,
+      "consecutive_failures": 88,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890443+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.538039+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.358694+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416438+00:00",
       "last_success_at": "2026-10-07T03:35:06.921137+00:00",
       "status": "active",
@@ -2218,11 +2228,11 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890416+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.573538+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.990233+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416408+00:00",
-      "last_success_at": "2027-01-01T04:46:46.573554+00:00",
+      "last_success_at": "2027-01-02T04:14:17.990237+00:00",
       "status": "active",
-      "total_nodes_yielded": 1162
+      "total_nodes_yielded": 1173
     },
     "GrandPlayListt": {
       "consecutive_failures": 3,
@@ -2612,10 +2622,10 @@
       "total_nodes_yielded": 0
     },
     "MTMVPN": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "proxy_mtm",
       "first_seen_at": "2026-09-07T02:09:46.420616+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.513321+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.077477+00:00",
       "last_seen_at": "2026-09-07T02:09:46.420616+00:00",
       "last_success_at": "2027-01-01T04:46:45.513326+00:00",
       "status": "active",
@@ -2748,19 +2758,19 @@
       "total_nodes_yielded": 0
     },
     "NFThunt": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "discovered_from": "alkai",
       "first_seen_at": "2026-12-31T04:31:01.205213+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.759457+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.685741+00:00",
       "last_seen_at": "2026-12-31T04:31:01.205213+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
     "NIM_VPN_ir": {
-      "consecutive_failures": 109,
+      "consecutive_failures": 110,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890425+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.846812+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.393045+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416419+00:00",
       "last_success_at": "2026-09-15T02:45:05.356825+00:00",
       "status": "active",
@@ -2803,10 +2813,10 @@
       "total_nodes_yielded": 0
     },
     "Nextid": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "discovered_from": "alkai",
       "first_seen_at": "2026-12-31T04:31:01.205240+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.701814+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.632858+00:00",
       "last_seen_at": "2026-12-31T04:31:01.205240+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -2876,10 +2886,10 @@
       "total_nodes_yielded": 0
     },
     "PROXY_MTM": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "MTMVPN",
       "first_seen_at": "2026-09-11T02:19:09.598323+00:00",
-      "last_probed_at": "2027-01-01T04:46:44.965580+00:00",
+      "last_probed_at": "2027-01-02T04:14:16.990791+00:00",
       "last_seen_at": "2026-09-11T02:19:09.598323+00:00",
       "last_success_at": "2027-01-01T04:46:44.965596+00:00",
       "status": "active",
@@ -2952,11 +2962,11 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890460+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.920490+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.761412+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416456+00:00",
-      "last_success_at": "2027-01-01T04:46:45.920496+00:00",
+      "last_success_at": "2027-01-02T04:14:17.761429+00:00",
       "status": "active",
-      "total_nodes_yielded": 3211
+      "total_nodes_yielded": 3237
     },
     "ProxyIP": {
       "consecutive_failures": 3,
@@ -3161,11 +3171,11 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890447+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.844928+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.716901+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416441+00:00",
-      "last_success_at": "2027-01-01T04:46:45.844934+00:00",
+      "last_success_at": "2027-01-02T04:14:17.716904+00:00",
       "status": "active",
-      "total_nodes_yielded": 2916
+      "total_nodes_yielded": 2959
     },
     "ShadowsocksM1": {
       "consecutive_failures": 3,
@@ -3558,11 +3568,11 @@
       "consecutive_failures": 0,
       "discovered_from": "hope_net",
       "first_seen_at": "2026-09-17T02:43:50.847670+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.845281+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.505619+00:00",
       "last_seen_at": "2026-09-17T02:43:50.847670+00:00",
-      "last_success_at": "2027-01-01T04:46:45.845286+00:00",
+      "last_success_at": "2027-01-02T04:14:17.505623+00:00",
       "status": "active",
-      "total_nodes_yielded": 11176
+      "total_nodes_yielded": 11220
     },
     "ShrimpAgent": {
       "consecutive_failures": 3,
@@ -3680,6 +3690,14 @@
       "last_probed_at": "2026-11-20T05:05:51.453579+00:00",
       "last_seen_at": "2026-11-18T05:23:04.896173+00:00",
       "status": "frozen",
+      "total_nodes_yielded": 0
+    },
+    "TEHRRAN_NEWS": {
+      "consecutive_failures": 0,
+      "discovered_from": "bored_vpn",
+      "first_seen_at": "2027-01-02T04:14:18.206918+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.206918+00:00",
+      "status": "candidate",
       "total_nodes_yielded": 0
     },
     "TFast": {
@@ -3866,11 +3884,11 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890473+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.226159+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.097025+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416469+00:00",
-      "last_success_at": "2027-01-01T04:46:47.226170+00:00",
+      "last_success_at": "2027-01-02T04:14:18.097043+00:00",
       "status": "active",
-      "total_nodes_yielded": 1652
+      "total_nodes_yielded": 1666
     },
     "V2RayTz": {
       "consecutive_failures": 3,
@@ -3912,31 +3930,31 @@
       "consecutive_failures": 0,
       "discovered_from": "V2rayCollector",
       "first_seen_at": "2026-09-07T02:09:46.543414+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.298900+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.716689+00:00",
       "last_seen_at": "2026-09-07T02:09:46.543414+00:00",
-      "last_success_at": "2027-01-01T04:46:46.298907+00:00",
+      "last_success_at": "2027-01-02T04:14:17.716699+00:00",
       "status": "active",
-      "total_nodes_yielded": 31542
+      "total_nodes_yielded": 31842
     },
     "V2rayCollector": {
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890418+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.845102+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.117032+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416410+00:00",
-      "last_success_at": "2027-01-01T04:46:45.845108+00:00",
+      "last_success_at": "2027-01-02T04:14:17.117044+00:00",
       "status": "active",
-      "total_nodes_yielded": 13412
+      "total_nodes_yielded": 13443
     },
     "V2rayNG3": {
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890444+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.845205+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.658669+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416440+00:00",
-      "last_success_at": "2027-01-01T04:46:45.845210+00:00",
+      "last_success_at": "2027-01-02T04:14:17.658686+00:00",
       "status": "active",
-      "total_nodes_yielded": 16341
+      "total_nodes_yielded": 16472
     },
     "V2rayNG_City": {
       "consecutive_failures": 3,
@@ -3978,11 +3996,11 @@
       "consecutive_failures": 0,
       "discovered_from": "V2cnf",
       "first_seen_at": "2026-11-30T05:28:20.345540+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.765625+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.360693+00:00",
       "last_seen_at": "2026-11-30T05:28:20.345540+00:00",
-      "last_success_at": "2027-01-01T04:46:45.765639+00:00",
+      "last_success_at": "2027-01-02T04:14:17.360696+00:00",
       "status": "active",
-      "total_nodes_yielded": 7026
+      "total_nodes_yielded": 7217
     },
     "VPsave_ADMIN": {
       "consecutive_failures": 3,
@@ -4042,21 +4060,21 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890462+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.282964+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.102482+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416458+00:00",
-      "last_success_at": "2027-01-01T04:46:46.282979+00:00",
+      "last_success_at": "2027-01-02T04:14:18.102491+00:00",
       "status": "active",
-      "total_nodes_yielded": 1603
+      "total_nodes_yielded": 1616
     },
     "VmessProtocol": {
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890438+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.929238+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.850106+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416433+00:00",
-      "last_success_at": "2027-01-01T04:46:46.929245+00:00",
+      "last_success_at": "2027-01-02T04:14:17.850117+00:00",
       "status": "active",
-      "total_nodes_yielded": 1936
+      "total_nodes_yielded": 1971
     },
     "WPNsupport": {
       "consecutive_failures": 3,
@@ -4257,17 +4275,19 @@
       "total_nodes_yielded": 0
     },
     "acwie": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "Fragment_Monitor",
       "first_seen_at": "2027-01-01T04:46:47.954509+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.589324+00:00",
       "last_seen_at": "2027-01-01T04:46:47.954509+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
     "acwik": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "Fragment_Monitor",
       "first_seen_at": "2027-01-01T04:46:47.954469+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.601209+00:00",
       "last_seen_at": "2027-01-01T04:46:47.954469+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -4471,21 +4491,21 @@
       "total_nodes_yielded": 0
     },
     "alkai": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "discovered_from": "V2cnf",
       "first_seen_at": "2026-12-30T04:19:57.896989+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.885850+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.683110+00:00",
       "last_seen_at": "2026-12-30T04:19:57.896989+00:00",
-      "status": "candidate",
+      "status": "frozen",
       "total_nodes_yielded": 0
     },
     "allnet9": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "discovered_from": "V2cnf",
       "first_seen_at": "2026-12-30T04:19:57.897036+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.759414+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.693813+00:00",
       "last_seen_at": "2026-12-30T04:19:57.897036+00:00",
-      "status": "candidate",
+      "status": "frozen",
       "total_nodes_yielded": 0
     },
     "allowed": {
@@ -4597,12 +4617,12 @@
       "total_nodes_yielded": 0
     },
     "anecdotal": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "discovered_from": "Farah_VPN",
       "first_seen_at": "2026-12-30T04:19:57.691119+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.808524+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.773393+00:00",
       "last_seen_at": "2026-12-30T04:19:57.691119+00:00",
-      "status": "candidate",
+      "status": "frozen",
       "total_nodes_yielded": 0
     },
     "angel": {
@@ -4624,10 +4644,19 @@
       "total_nodes_yielded": 0
     },
     "anjelik": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "Fragment_Monitor",
       "first_seen_at": "2027-01-01T04:46:47.936547+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.795354+00:00",
       "last_seen_at": "2027-01-01T04:46:47.936547+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "anycast": {
+      "consecutive_failures": 0,
+      "discovered_from": "V2cnf",
+      "first_seen_at": "2027-01-02T04:14:17.716776+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.716776+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -4784,6 +4813,14 @@
       "status": "frozen",
       "total_nodes_yielded": 0
     },
+    "arvan": {
+      "consecutive_failures": 0,
+      "discovered_from": "VmessProtocol",
+      "first_seen_at": "2027-01-02T04:14:17.850138+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.850138+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "arvancloud": {
       "consecutive_failures": 3,
       "discovered_from": "V2rayCollector",
@@ -4854,6 +4891,14 @@
       "last_probed_at": "2026-12-15T17:49:27.217786+00:00",
       "last_seen_at": "2026-12-02T19:28:31.730531+00:00",
       "status": "frozen",
+      "total_nodes_yielded": 0
+    },
+    "atnun": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589230+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589230+00:00",
+      "status": "candidate",
       "total_nodes_yielded": 0
     },
     "aud8kbq": {
@@ -5100,10 +5145,10 @@
       "total_nodes_yielded": 0
     },
     "azadnet": {
-      "consecutive_failures": 22,
+      "consecutive_failures": 23,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890465+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.458377+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.515454+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416461+00:00",
       "last_success_at": "2026-12-09T08:50:52.414169+00:00",
       "status": "active",
@@ -5172,11 +5217,19 @@
       "status": "frozen",
       "total_nodes_yielded": 0
     },
+    "bak198": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.505352+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.505352+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "banana": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "discovered_from": "VmessProtocol",
       "first_seen_at": "2026-12-31T04:31:00.696939+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.899083+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.825240+00:00",
       "last_seen_at": "2026-12-31T04:31:00.696939+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -5253,6 +5306,14 @@
       "status": "frozen",
       "total_nodes_yielded": 0
     },
+    "bdb1aee26ce8ea35": {
+      "consecutive_failures": 0,
+      "discovered_from": "V2rayCollector",
+      "first_seen_at": "2027-01-02T04:14:17.117059+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.117059+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "bdc5a0t": {
       "consecutive_failures": 3,
       "discovered_from": "proxy_mtm",
@@ -5260,6 +5321,14 @@
       "last_probed_at": "2026-12-18T03:26:48.827485+00:00",
       "last_seen_at": "2026-12-05T05:29:07.929235+00:00",
       "status": "frozen",
+      "total_nodes_yielded": 0
+    },
+    "bepem": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.588996+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.588996+00:00",
+      "status": "candidate",
       "total_nodes_yielded": 0
     },
     "ber1d": {
@@ -5359,6 +5428,14 @@
       "last_probed_at": "2026-10-18T02:23:57.724642+00:00",
       "last_seen_at": "2026-10-15T02:36:02.629960+00:00",
       "status": "frozen",
+      "total_nodes_yielded": 0
+    },
+    "binder": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.433482+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.433482+00:00",
+      "status": "candidate",
       "total_nodes_yielded": 0
     },
     "biography": {
@@ -5473,11 +5550,11 @@
       "consecutive_failures": 0,
       "discovered_from": "V2rayCollector",
       "first_seen_at": "2026-11-22T04:23:01.282991+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.864016+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.206822+00:00",
       "last_seen_at": "2026-11-22T04:23:01.282991+00:00",
-      "last_success_at": "2027-01-01T04:46:46.864021+00:00",
+      "last_success_at": "2027-01-02T04:14:18.206837+00:00",
       "status": "active",
-      "total_nodes_yielded": 1149
+      "total_nodes_yielded": 1157
     },
     "bounded": {
       "consecutive_failures": 3,
@@ -5804,10 +5881,10 @@
       "total_nodes_yielded": 0
     },
     "cdn32": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "discovered_from": "cdn83",
       "first_seen_at": "2026-12-31T04:31:01.374254+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.773148+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.833977+00:00",
       "last_seen_at": "2026-12-31T04:31:01.374254+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -5822,10 +5899,10 @@
       "total_nodes_yielded": 0
     },
     "cdn40": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "discovered_from": "cdn83",
       "first_seen_at": "2026-12-31T04:31:01.374360+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.907327+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.831246+00:00",
       "last_seen_at": "2026-12-31T04:31:01.374360+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -5840,12 +5917,12 @@
       "total_nodes_yielded": 0
     },
     "cdn83": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "discovered_from": "V2cnf",
       "first_seen_at": "2026-12-28T03:59:39.309831+00:00",
-      "last_probed_at": "2027-01-01T04:46:48.065981+00:00",
+      "last_probed_at": "2027-01-02T04:14:19.016499+00:00",
       "last_seen_at": "2026-12-28T03:59:39.309831+00:00",
-      "status": "candidate",
+      "status": "frozen",
       "total_nodes_yielded": 0
     },
     "cdnrupc4": {
@@ -6054,6 +6131,14 @@
       "status": "frozen",
       "total_nodes_yielded": 0
     },
+    "co0lv": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589109+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589109+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "cobblestone": {
       "consecutive_failures": 3,
       "discovered_from": "Farah_VPN",
@@ -6099,6 +6184,14 @@
       "status": "frozen",
       "total_nodes_yielded": 0
     },
+    "compass": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.505398+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.505398+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "concrete": {
       "consecutive_failures": 3,
       "discovered_from": "Farah_VPN",
@@ -6112,11 +6205,11 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890457+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.929162+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.273656+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416453+00:00",
-      "last_success_at": "2027-01-01T04:46:46.929171+00:00",
+      "last_success_at": "2027-01-02T04:14:18.273670+00:00",
       "status": "active",
-      "total_nodes_yielded": 1425
+      "total_nodes_yielded": 1431
     },
     "connect": {
       "consecutive_failures": 3,
@@ -6696,6 +6789,14 @@
       "status": "frozen",
       "total_nodes_yielded": 0
     },
+    "deathinfamily": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.505326+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.505326+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "decdn": {
       "consecutive_failures": 3,
       "discovered_from": "V2rayCollector",
@@ -7168,6 +7269,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "e99e3f90fc60986c": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.505451+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.505451+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "ea22e7t": {
       "consecutive_failures": 0,
       "discovered_from": "proxy_mtm",
@@ -7253,6 +7362,14 @@
       "last_probed_at": "2026-11-13T04:24:54.743246+00:00",
       "last_seen_at": "2026-11-10T05:28:02.978721+00:00",
       "status": "frozen",
+      "total_nodes_yielded": 0
+    },
+    "edrun": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.574132+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.574132+00:00",
+      "status": "candidate",
       "total_nodes_yielded": 0
     },
     "efa11": {
@@ -7753,11 +7870,11 @@
       "consecutive_failures": 0,
       "discovered_from": "outline_vpn",
       "first_seen_at": "2026-09-28T02:51:35.961897+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.158937+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.119104+00:00",
       "last_seen_at": "2026-09-28T02:51:35.961897+00:00",
-      "last_success_at": "2027-01-01T04:46:47.158955+00:00",
+      "last_success_at": "2027-01-02T04:14:18.119113+00:00",
       "status": "active",
-      "total_nodes_yielded": 839
+      "total_nodes_yielded": 853
     },
     "faxf32gkfzoxqv": {
       "consecutive_failures": 3,
@@ -7845,6 +7962,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "femod": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589291+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589291+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "fera3": {
       "consecutive_failures": 3,
       "discovered_from": "GozargahAzad",
@@ -7924,6 +8049,14 @@
       "last_probed_at": "2026-11-05T04:31:05.221407+00:00",
       "last_seen_at": "2026-10-30T03:47:27.183067+00:00",
       "status": "frozen",
+      "total_nodes_yielded": 0
+    },
+    "film3": {
+      "consecutive_failures": 0,
+      "discovered_from": "bored_vpn",
+      "first_seen_at": "2027-01-02T04:14:18.206848+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.206848+00:00",
+      "status": "candidate",
       "total_nodes_yielded": 0
     },
     "filmak": {
@@ -8058,10 +8191,10 @@
       "total_nodes_yielded": 0
     },
     "fnet00": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890464+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.458411+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.495881+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416459+00:00",
       "last_success_at": "2026-12-29T05:22:58.577778+00:00",
       "status": "active",
@@ -8134,6 +8267,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "foseo": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589088+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589088+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "fr1oo": {
       "consecutive_failures": 0,
       "discovered_from": "Shh_Proxy",
@@ -8181,17 +8322,17 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890453+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.573652+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.672819+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416449+00:00",
-      "last_success_at": "2027-01-01T04:46:46.573658+00:00",
+      "last_success_at": "2027-01-02T04:14:17.672821+00:00",
       "status": "active",
-      "total_nodes_yielded": 2124
+      "total_nodes_yielded": 2142
     },
     "free_v2ray": {
-      "consecutive_failures": 126,
+      "consecutive_failures": 127,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2027-01-01T04:46:47.159060+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.413886+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
@@ -8727,6 +8868,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "hatop": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589251+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589251+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "hazard": {
       "consecutive_failures": 0,
       "discovered_from": "Unity",
@@ -8780,6 +8929,14 @@
       "discovered_from": "v2rayNG_Matsuri",
       "first_seen_at": "2026-10-13T04:49:05.851861+00:00",
       "last_seen_at": "2026-10-13T04:49:05.851861+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "hg288": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.588949+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.588949+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -8913,10 +9070,10 @@
       "total_nodes_yielded": 0
     },
     "hope_net": {
-      "consecutive_failures": 16,
+      "consecutive_failures": 17,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890467+00:00",
-      "last_probed_at": "2027-01-01T04:46:44.876388+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.077452+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416463+00:00",
       "last_success_at": "2026-12-15T17:49:26.687347+00:00",
       "status": "active",
@@ -9367,6 +9524,14 @@
       "discovered_from": "exteraGram",
       "first_seen_at": "2026-11-15T04:04:58.109053+00:00",
       "last_seen_at": "2026-11-15T04:04:58.109053+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "irpanellink": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.505470+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.505470+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -10402,6 +10567,30 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "menu2": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.505303+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.505303+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "menu3": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.360752+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.360752+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "menu4": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.360725+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.360725+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "meshddeck": {
       "consecutive_failures": 0,
       "discovered_from": "v2rayNG_Matsuri",
@@ -10504,6 +10693,14 @@
       "discovered_from": "V2RayRootFree",
       "first_seen_at": "2026-09-07T02:09:46.883799+00:00",
       "last_seen_at": "2026-09-07T02:09:46.883799+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "mjalang": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589170+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589170+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -10955,6 +11152,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "nevun": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589271+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589271+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "news2": {
       "consecutive_failures": 0,
       "discovered_from": "V2rayCollector",
@@ -10987,6 +11192,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "nftStore": {
+      "consecutive_failures": 0,
+      "discovered_from": "anjelik",
+      "first_seen_at": "2027-01-02T04:14:18.795369+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.795369+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "nftstore": {
       "consecutive_failures": 0,
       "discovered_from": "alkai",
@@ -11012,10 +11225,10 @@
       "total_nodes_yielded": 0
     },
     "nim_vpn_ir": {
-      "consecutive_failures": 109,
+      "consecutive_failures": 110,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890469+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.759463+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.515471+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416465+00:00",
       "last_success_at": "2026-09-15T02:45:05.298675+00:00",
       "status": "active",
@@ -11082,6 +11295,14 @@
       "discovered_from": "exteraPluginsSup",
       "first_seen_at": "2026-11-20T05:05:51.865546+00:00",
       "last_seen_at": "2026-11-20T05:05:51.865546+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "node1": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.433435+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.433435+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -11405,15 +11626,31 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "oslocagri": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.588872+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.588872+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "osloworld": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.588974+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.588974+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "outline_vpn": {
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890470+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.199644+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.831253+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416467+00:00",
-      "last_success_at": "2027-01-01T04:46:46.199660+00:00",
+      "last_success_at": "2027-01-02T04:14:17.831266+00:00",
       "status": "active",
-      "total_nodes_yielded": 18761
+      "total_nodes_yielded": 18967
     },
     "output": {
       "consecutive_failures": 0,
@@ -12104,10 +12341,10 @@
       "total_nodes_yielded": 0
     },
     "proxy_mtm": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890411+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.513397+00:00",
+      "last_probed_at": "2027-01-02T04:14:16.945365+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416400+00:00",
       "last_success_at": "2027-01-01T04:46:45.513404+00:00",
       "status": "active",
@@ -12417,6 +12654,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "reside": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589022+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589022+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "resources": {
       "consecutive_failures": 0,
       "discovered_from": "Farah_VPN",
@@ -12466,10 +12711,10 @@
       "total_nodes_yielded": 0
     },
     "ripaojiedian": {
-      "consecutive_failures": 126,
+      "consecutive_failures": 127,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2027-01-01T04:46:47.842136+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.547943+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
@@ -12479,6 +12724,14 @@
       "discovered_from": "designers",
       "first_seen_at": "2026-11-28T05:44:07.884191+00:00",
       "last_seen_at": "2026-11-28T05:44:07.884191+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "robin": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.433511+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.433511+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -12534,11 +12787,11 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890395+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.844988+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.360637+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416379+00:00",
-      "last_success_at": "2027-01-01T04:46:45.844992+00:00",
+      "last_success_at": "2027-01-02T04:14:17.360640+00:00",
       "status": "active",
-      "total_nodes_yielded": 5361
+      "total_nodes_yielded": 5464
     },
     "ryanserver": {
       "consecutive_failures": 0,
@@ -12865,6 +13118,14 @@
       "discovered_from": "V2cnf",
       "first_seen_at": "2026-12-22T04:56:54.631982+00:00",
       "last_seen_at": "2026-12-22T04:56:54.631982+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "sherlock": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.505432+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.505432+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -13700,6 +13961,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "thorin": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.505415+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.505415+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "thumbs": {
       "consecutive_failures": 0,
       "discovered_from": "proxy_mtm",
@@ -13753,6 +14022,14 @@
       "discovered_from": "Design480",
       "first_seen_at": "2026-11-16T04:04:18.252528+00:00",
       "last_seen_at": "2026-11-16T04:04:18.252528+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "tinchlimi": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589211+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589211+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -13972,6 +14249,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "ttedehesh": {
+      "consecutive_failures": 0,
+      "discovered_from": "bored_vpn",
+      "first_seen_at": "2027-01-02T04:14:18.206941+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.206941+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "ttww11": {
       "consecutive_failures": 0,
       "discovered_from": "Farah_VPN",
@@ -14113,6 +14398,14 @@
       "discovered_from": "FreakConfig",
       "first_seen_at": "2026-09-26T02:49:49.134856+00:00",
       "last_seen_at": "2026-09-26T02:49:49.134856+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "tutep": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589191+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589191+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -14396,6 +14689,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "usroomi": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.505230+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.505230+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "ustun": {
       "consecutive_failures": 0,
       "discovered_from": "VPsave",
@@ -14428,6 +14729,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "uyatsizda": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589065+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589065+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "uyt24": {
       "consecutive_failures": 0,
       "discovered_from": "FreakConfig",
@@ -14437,10 +14746,10 @@
       "total_nodes_yielded": 0
     },
     "v2list": {
-      "consecutive_failures": 126,
+      "consecutive_failures": 127,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2027-01-01T04:46:47.759441+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.628881+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
@@ -14465,11 +14774,11 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890409+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.513185+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.505530+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416397+00:00",
-      "last_success_at": "2027-01-01T04:46:45.513202+00:00",
+      "last_success_at": "2027-01-02T04:14:17.505534+00:00",
       "status": "active",
-      "total_nodes_yielded": 7264
+      "total_nodes_yielded": 7313
     },
     "v2rayNG_Matsuri1": {
       "consecutive_failures": 0,
@@ -14483,17 +14792,17 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890452+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.298801+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.869450+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416447+00:00",
-      "last_success_at": "2027-01-01T04:46:46.298818+00:00",
+      "last_success_at": "2027-01-02T04:14:17.869457+00:00",
       "status": "active",
-      "total_nodes_yielded": 1534
+      "total_nodes_yielded": 1547
     },
     "v2ray_free_nodes": {
-      "consecutive_failures": 126,
+      "consecutive_failures": 127,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2027-01-01T04:46:47.363298+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.515483+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
@@ -14510,31 +14819,31 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890441+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.722525+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.716864+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416436+00:00",
-      "last_success_at": "2027-01-01T04:46:46.722550+00:00",
+      "last_success_at": "2027-01-02T04:14:17.716868+00:00",
       "status": "active",
-      "total_nodes_yielded": 1770
+      "total_nodes_yielded": 1785
     },
     "v2ray_swhil": {
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890429+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.844785+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.077599+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416424+00:00",
-      "last_success_at": "2027-01-01T04:46:45.844791+00:00",
+      "last_success_at": "2027-01-02T04:14:17.077603+00:00",
       "status": "active",
-      "total_nodes_yielded": 6018
+      "total_nodes_yielded": 6069
     },
     "v2rayan": {
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890448+00:00",
-      "last_probed_at": "2027-01-01T04:46:47.338902+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.273779+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416443+00:00",
-      "last_success_at": "2027-01-01T04:46:47.338907+00:00",
+      "last_success_at": "2027-01-02T04:14:18.273782+00:00",
       "status": "active",
-      "total_nodes_yielded": 354
+      "total_nodes_yielded": 357
     },
     "v2rayng": {
       "consecutive_failures": 0,
@@ -14764,11 +15073,11 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890415+00:00",
-      "last_probed_at": "2027-01-01T04:46:45.844718+00:00",
+      "last_probed_at": "2027-01-02T04:14:17.505706+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416404+00:00",
-      "last_success_at": "2027-01-01T04:46:45.844724+00:00",
+      "last_success_at": "2027-01-02T04:14:17.505709+00:00",
       "status": "active",
-      "total_nodes_yielded": 2832
+      "total_nodes_yielded": 2856
     },
     "vlo3oy3avp": {
       "consecutive_failures": 0,
@@ -14783,6 +15092,22 @@
       "discovered_from": "hope_net",
       "first_seen_at": "2026-09-07T02:09:46.880017+00:00",
       "last_seen_at": "2026-09-07T02:09:46.880017+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "vogiece": {
+      "consecutive_failures": 0,
+      "discovered_from": "acwie",
+      "first_seen_at": "2027-01-02T04:14:18.589328+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589328+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "voldemort": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.505375+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.505375+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -14830,11 +15155,11 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890455+00:00",
-      "last_probed_at": "2027-01-01T04:46:46.573730+00:00",
+      "last_probed_at": "2027-01-02T04:14:18.206989+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416451+00:00",
-      "last_success_at": "2027-01-01T04:46:46.573737+00:00",
+      "last_success_at": "2027-01-02T04:14:18.206992+00:00",
       "status": "active",
-      "total_nodes_yielded": 1180
+      "total_nodes_yielded": 1190
     },
     "vpn_proxy400": {
       "consecutive_failures": 0,
@@ -14865,6 +15190,14 @@
       "discovered_from": "Farah_VPN",
       "first_seen_at": "2026-09-08T02:21:56.346659+00:00",
       "last_seen_at": "2026-09-08T02:21:56.346659+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "vupox": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.588925+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.588925+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -14972,6 +15305,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "welcome": {
+      "consecutive_failures": 0,
+      "discovered_from": "v2rayNG_Matsuri",
+      "first_seen_at": "2027-01-02T04:14:17.505572+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.505572+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "welovefoxy": {
       "consecutive_failures": 0,
       "discovered_from": "VPsave",
@@ -15033,6 +15374,14 @@
       "discovered_from": "Farah_VPN",
       "first_seen_at": "2026-10-10T03:39:15.211996+00:00",
       "last_seen_at": "2026-10-10T03:39:15.211996+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "wjends": {
+      "consecutive_failures": 0,
+      "discovered_from": "VPsave",
+      "first_seen_at": "2027-01-02T04:14:17.427953+00:00",
+      "last_seen_at": "2027-01-02T04:14:17.427953+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -15121,6 +15470,14 @@
       "discovered_from": "bored_vpn",
       "first_seen_at": "2026-12-15T17:49:24.720159+00:00",
       "last_seen_at": "2026-12-15T17:49:24.720159+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "xarromda": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589043+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589043+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
@@ -15284,6 +15641,14 @@
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "yaggami": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589150+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589150+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "yandexcdn10": {
       "consecutive_failures": 0,
       "discovered_from": "V2cnf",
@@ -15296,11 +15661,19 @@
       "consecutive_failures": 0,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-07T02:09:44.890432+00:00",
-      "last_probed_at": "2027-01-01T04:46:44.873653+00:00",
+      "last_probed_at": "2027-01-02T04:14:16.990693+00:00",
       "last_seen_at": "2026-12-29T05:22:56.416428+00:00",
-      "last_success_at": "2027-01-01T04:46:44.873668+00:00",
+      "last_success_at": "2027-01-02T04:14:16.990707+00:00",
       "status": "active",
-      "total_nodes_yielded": 4838
+      "total_nodes_yielded": 4879
+    },
+    "yappfer": {
+      "consecutive_failures": 0,
+      "discovered_from": "Fragment_Monitor",
+      "first_seen_at": "2027-01-02T04:14:18.589129+00:00",
+      "last_seen_at": "2027-01-02T04:14:18.589129+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
     },
     "yastorovsky": {
       "consecutive_failures": 0,
